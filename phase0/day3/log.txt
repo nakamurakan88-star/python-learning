@@ -1,0 +1,4 @@
+INFO: System started
+WARNING: Low memory
+ERROR: Something went wrong
+INFO: Finished successfully
